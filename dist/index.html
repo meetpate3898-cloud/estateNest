@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="EstateNest — curated homes for modern living." />
+    <title>EstateNest — Find Your Place</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <meta name="description" content="Discover, compare, and save homes for sale or rent with property search, detailed listings, agent profiles, and tools to connect with real estate professionals.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" href="/favicon.png">
+    <meta property="og:title" content="Figma Make App">
+    <meta property="og:description" content="Discover, compare, and save homes for sale or rent with property search, detailed listings, agent profiles, and tools to connect with real estate professionals.">
+    <script type="module" crossorigin src="/assets/index-DE8BPD59.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CUpC9zoY.css">
+  </head>
+  <body>
+    <header class="site-header" id="home">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="EstateNest home"><span class="brand-mark">E</span><span>EstateNest</span></a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links">
+          <a href="#home">Home</a><a href="#properties" data-purpose="Buy">Buy</a><a href="#properties" data-purpose="Rent">Rent</a>
+          <a href="#contact" data-subject="Sell a property">Sell</a><a href="#about">About Us</a><a href="#contact">Contact</a>
+          <button class="btn btn-dark nav-login" type="button">Login / Sign Up</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <p class="eyebrow light">Thoughtfully curated homes</p>
+          <h1 id="hero-title">Find Your Place<br />in the World.</h1>
+          <p class="hero-copy">Discover properties that match your lifestyle, dreams and budget.</p>
+          <form class="search-panel" id="property-search" novalidate>
+            <label><span>Location</span><input id="search-location" type="search" placeholder="City or neighbourhood" /></label>
+            <label><span>Property type</span><select id="search-type"><option value="">Any type</option><option>Apartment</option><option>Villa</option><option>House</option><option>Penthouse</option></select></label>
+            <label><span>Purpose</span><select id="search-purpose"><option value="">Buy or rent</option><option>Buy</option><option>Rent</option></select></label>
+            <label><span>Price range ($)</span><div class="price-inputs"><input id="min-price" type="number" min="0" placeholder="Min" aria-label="Minimum price" /><input id="max-price" type="number" min="0" placeholder="Max" aria-label="Maximum price" /></div></label>
+            <button class="btn btn-gold search-btn" type="submit"><span>Search homes</span><span aria-hidden="true">↗</span></button>
+          </form>
+        </div>
+        <div class="hero-stat"><strong>2,400+</strong><span>verified listings</span></div>
+      </section>
+
+      <section class="section properties-section" id="properties">
+        <div class="container">
+          <div class="section-head">
+            <div><p class="eyebrow">Distinctive properties</p><h2>Homes worth discovering</h2></div>
+            <p>Explore a considered collection of homes, selected for their design, location and enduring value.</p>
+          </div>
+          <div class="filter-row" role="group" aria-label="Filter properties">
+            <button class="filter active" data-type="All">All properties</button><button class="filter" data-type="Apartment">Apartments</button>
+            <button class="filter" data-type="Villa">Villas</button><button class="filter" data-type="House">Houses</button><button class="filter" data-type="Penthouse">Penthouses</button>
+          </div>
+          <div class="results-meta"><span id="results-count"></span><button id="clear-filters" class="text-btn" type="button" hidden>Clear filters</button></div>
+          <div class="property-grid" id="property-grid"></div>
+          <div class="empty-state" id="empty-state" hidden><h3>No exact matches yet</h3><p>Try expanding your location or price range.</p><button class="btn btn-dark" type="button">Reset search</button></div>
+        </div>
+      </section>
+
+      <section class="section locations-section" id="locations">
+        <div class="container">
+          <div class="section-head"><div><p class="eyebrow">Where life happens</p><h2>Explore coveted locations</h2></div><p>From vibrant city neighbourhoods to quieter enclaves, discover a place that moves at your pace.</p></div>
+          <div class="location-grid" id="location-grid"></div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="container about-grid">
+          <div class="about-image"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85" alt="Elegant modern living room" /><div class="about-badge"><strong>12</strong><span>years of local expertise</span></div></div>
+          <div class="about-content"><p class="eyebrow">Why EstateNest</p><h2>A better way to move forward.</h2><p class="lead">We make property decisions feel clear, personal and considered—so you can focus on the life you’re building.</p><div class="benefit-list" id="benefit-list"></div></div>
+        </div>
+      </section>
+
+      <section class="section agents-section" id="agents">
+        <div class="container">
+          <div class="section-head"><div><p class="eyebrow">People you can trust</p><h2>Meet your property advisors</h2></div><p>Local expertise, straightforward advice and a genuine commitment to your next move.</p></div>
+          <div class="agent-grid" id="agent-grid"></div>
+        </div>
+      </section>
+
+      <section class="section testimonials-section" aria-label="Client testimonials">
+        <div class="container testimonial-wrap">
+          <div class="testimonial-intro"><p class="eyebrow light">Client stories</p><h2>Trusted by people making big moves.</h2><div class="slider-controls"><button id="testimonial-prev" aria-label="Previous testimonial">←</button><button id="testimonial-next" aria-label="Next testimonial">→</button></div></div>
+          <div class="testimonial-card" id="testimonial-card" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="cta-section">
+        <div class="container cta-inner"><div><p class="eyebrow light">Your next chapter starts here</p><h2>Ready to Find Your Dream Property?</h2></div><a class="btn btn-light" href="#properties">Explore Properties <span>↗</span></a></div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-copy"><p class="eyebrow">Start a conversation</p><h2>Tell us what you’re looking for.</h2><p>Whether you’re searching, selling or simply exploring, our advisors are here to help you make the right move.</p>
+            <div class="contact-details"><a href="tel:+13105550180"><span>Call</span>+1 (310) 555-0180</a><a href="mailto:hello@estatenest.com"><span>Email</span>hello@estatenest.com</a><p><span>Visit</span>Santa Monica, California</p></div>
+          </div>
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row"><label><span>Name *</span><input name="name" required placeholder="Your full name" /></label><label><span>Email *</span><input name="email" type="email" required placeholder="you@example.com" /></label></div>
+            <div class="form-row"><label><span>Phone *</span><input name="phone" type="tel" required placeholder="+1 (555) 000-0000" /></label><label><span>Subject *</span><select name="subject" required><option value="">Choose a subject</option><option>Buy a property</option><option>Rent a property</option><option>Sell a property</option><option>General enquiry</option></select></label></div>
+            <label><span>Message *</span><textarea name="message" rows="5" required minlength="10" placeholder="Tell us how we can help"></textarea></label>
+            <button class="btn btn-dark" type="submit">Send enquiry <span>↗</span></button><p class="form-status" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand"><a class="brand light-brand" href="#home"><span class="brand-mark">E</span><span>EstateNest</span></a><p>Thoughtfully selected homes and trusted guidance for every chapter of life.</p><div class="socials"><a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram">ig</a><a href="https://linkedin.com" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a><a href="https://facebook.com" target="_blank" rel="noreferrer" aria-label="Facebook">f</a></div></div>
+        <div><h3>Explore</h3><a href="#home">Home</a><a href="#properties">Buy</a><a href="#properties">Rent</a><a href="#agents">Our agents</a></div>
+        <div><h3>Properties</h3><a href="#properties">Apartments</a><a href="#properties">Villas</a><a href="#properties">Houses</a><a href="#properties">Penthouses</a></div>
+        <div class="newsletter"><h3>The Nest Edit</h3><p>New listings and neighbourhood notes, delivered monthly.</p><form id="newsletter-form" novalidate><input type="email" aria-label="Email address" placeholder="Email address" required /><button type="submit" aria-label="Subscribe">→</button></form><p class="newsletter-status" role="status"></p></div>
+      </div>
+      <div class="container footer-bottom"><span>© 2025 EstateNest. All rights reserved.</span><div><a href="#">Privacy</a><a href="#">Terms</a></div></div>
+    </footer>
+
+    <div class="modal" id="property-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-dialog">
+        <button class="modal-close" data-close-modal aria-label="Close property details">×</button>
+        <div id="modal-content"></div>
+      </div>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
