@@ -1,0 +1,10 @@
+{
+  "description": "Discover, compare, and save homes for sale or rent with property search, detailed listings, agent profiles, and tools to connect with real estate professionals.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
